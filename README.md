@@ -33,7 +33,7 @@ class Sahithya:
 
         self.name = "Pothula Sahithya"
 
-        self.education = "B.Tech ECSE @ VIT Chennai"
+        self.education = "B.Tech ECM @ VIT Chennai"
 
         self.interests = [
             "Artificial Intelligence",
